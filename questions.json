@@ -1,0 +1,259 @@
+{
+  "heading": "GSG4_Triangles and Their types",
+  "topics": [
+    {
+      "heading": "Triangles and Their types",
+      "questions": [
+
+{
+"questionNo":1,
+"question":["Which statement is <b>ALWAYS</b> true for a triangle?"],
+"options":[
+{"text":"A triangle has all equal sides"},
+{"text":"A triangle has one obtuse angle"},
+{"text":"A triangle has three vertices"},
+{"text":"Both A and C"}
+],
+"answer":2
+},
+
+{
+"questionNo":2,
+"question":["Which statement is <b>SOMETIMES</b> true for a triangle?"],
+"options":[
+{"text":"A triangle has three angles"},
+{"text":"A triangle is closed"},
+{"text":"A triangle has one right angle"},
+{"text":"A triangle has three sides"}
+],
+"answer":2
+},
+
+{
+"questionNo":3,
+"question":["Look at the triangle shown.<br>","Which type of triangle is this?"],
+"options":[
+{"text":"Equilateral"},
+{"text":"Isosceles"},
+{"text":"Scalene"},
+{"text":"Right-angled"}
+],
+"image":"./assests/images/question/21.png",
+"answer":1
+},
+
+{
+"questionNo":4,
+"question":["Look at the triangle shown.<br>","Which type of triangle is this?"],
+"options":[
+{"text":"Isosceles"},
+{"text":"Right-angled"},
+{"text":"Equilateral"},
+{"text":"Scalene"}
+],
+"image":"./assests/images/question/22.png",
+"answer":3
+},
+
+{
+"questionNo":5,
+"question":[
+"Look at the triangle shown.<br>",
+"<b>Ava says</b> the triangle is equilateral because all three sides are equal.",
+"<br><b>Ben says</b> the triangle is not equilateral.<br>",
+"Who is correct?"
+],
+"options":[
+{"text":"Ava only"},
+{"text":"Ben only"},
+{"text":"Both Ava and Ben"},
+{"text":"Neither Ava nor Ben"}
+],
+"image":"./assests/images/question/23.png",
+"answer":0
+},
+
+{
+"questionNo":6,
+"question":[
+"Look at the triangle shown.<br>",
+"Two students are talking.<br>",
+"<b>Noah says</b> the triangle must be equilateral.<br>",
+"<b>Zara says </b>the triangle is isosceles.<br>",
+"Who is correct?"
+],
+"options":[
+{"text":"Noah only"},
+{"text":"Zara only"},
+{"text":"Both Noah and Zara"},
+{"text":"Neither Noah nor Zara"}
+],
+"image":"./assests/images/question/24.png",
+"answer":1
+},
+
+{
+"questionNo":7,
+"question":["Look at the triangle shown.<br>","Which type of triangle is this?"],
+"options":[
+{"text":"Acute-angled"},
+{"text":"Right-angled"},
+{"text":"Obtuse-angled"},
+{"text":"Equilateral"}
+],
+"image":"./assests/images/question/25.png",
+"answer":1
+},
+
+{
+"questionNo":8,
+"question":["Look at the triangle shown.<br>","Which type of triangle is this?"],
+"options":[
+{"text":"Acute-angled"},
+{"text":"Right-angled"},
+{"text":"Obtuse-angled"},
+{"text":"Isosceles"}
+],
+"image":"./assests/images/question/26.png",
+"answer":2
+},
+
+{
+"questionNo":9,
+"question":["Look at the triangle shown.<br>","Which statement is correct?"],
+"options":[
+{"text":"The triangle must have a right angle"},
+{"text":"The triangle could have one right angle"},
+{"text":"The triangle must have three acute angles"},
+{"text":"The triangle could have two right angles"}
+],
+"image":"./assests/images/question/27.png",
+"answer":1
+},
+
+{
+"questionNo":10,
+"question":["Look at the triangle shown.<br>","Which statement is correct?"],
+"options":[
+{"text":"The triangle could have one obtuse angle"},
+{"text":"The triangle could have two obtuse angles"},
+{"text":"The triangle must have three obtuse angles"},
+{"text":"The triangle must have no acute angles"}
+],
+"image":"./assests/images/question/28.png",
+"answer":0
+},
+
+{
+"questionNo":11,
+"question":[
+"Look at the triangle shown.<br>",
+"The triangle has: ",
+"<b>one obtuse angle</b>, and ",
+"<b>two equal sides.</b><br>",
+"Which statement is correct?"
+],
+"options":[
+{"text":"The triangle must be equilateral"},
+{"text":"The triangle must be isosceles"},
+{"text":"The triangle must be right-angled"},
+{"text":"The triangle must have no acute angles"}
+],
+"image":"./assests/images/question/29.png",
+"answer":1
+},
+
+{
+"questionNo":12,
+"question":[
+"Look at the triangle shown.<br>",
+"The triangle has: ",
+"<b>all angles acute</b>, and ",
+"<b>exactly two equal sides</b>.<br>",
+"Which statement is correct?"
+],
+"options":[
+{"text":"The triangle must be equilateral"},
+{"text":"The triangle must be scalene"},
+{"text":"The triangle must be isosceles"},
+{"text":"The triangle must be right-angled"}
+],
+"image":"./assests/images/question/30.png",
+"answer":2
+},
+
+{
+"questionNo":13,
+"question":[
+"Look at the information about a triangle.<br>",
+"The triangle has <b>one obtuse angle</b>.<br>",
+"The triangle has <b>no equal sides</b>. <br>",
+"Which triangle could it be?"
+],
+"options":[
+{"text":"Equilateral"},
+{"text":"Isosceles"},
+{"text":"Scalene"},
+{"text":"Right-angled"}
+],
+"answer":2
+},
+
+{
+"questionNo":14,
+"question":[
+"Look at the information about a triangle.<br>",
+"The triangle has <b>all angles acute</b>.<br>",
+"The triangle has <b>three equal sides</b>.<br>",
+"Which triangle could it be?"
+],
+"options":[
+{"text":"Scalene"},
+{"text":"Isosceles"},
+{"text":"Equilateral"},
+{"text":"Right-angled"}
+],
+"answer":2
+},
+
+{
+"questionNo":15,
+"question":[
+"Look at <b>Triangle A</b> and <b>Triangle B</b>.<br>",
+"Triangle A has <b>three equal sides</b> and ",
+"Triangle B has <b>two equal sides</b>.<br>",
+"Which statement is correct?"
+],
+"options":[
+{"text":"Triangle A has more equal sides"},
+{"text":"Triangle B has more equal sides"},
+{"text":"Both triangles have the same number of equal sides"},
+{"text":"Neither triangle has any equal sides"}
+],
+"image":"./assests/images/question/31.png",
+"answer":0
+},
+
+{
+"questionNo":16,
+"question":[
+"Look at <b>Triangle A</b> and <b>Triangle B</b>.<br>",
+"Triangle A has <b>one obtuse angle</b> and ",
+"Triangle B has <b>one right angle</b>.<br>",
+"Which statement is correct?"
+],
+"options":[
+{"text":"Both triangles have a right angle"},
+{"text":"Triangle A has an obtuse angle and Triangle B has a right angle"},
+{"text":"Triangle B has an obtuse angle and Triangle A has a right angle"},
+{"text":"Neither triangle has an obtuse or right angle"}
+],
+"image":"./assests/images/question/32.png",
+"answer":1
+}
+]
+
+
+    }
+  ]
+}
